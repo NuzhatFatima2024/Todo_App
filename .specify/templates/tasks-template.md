@@ -25,21 +25,21 @@ description: "Task list template for feature implementation"
 - **Mobile**: `api/src/`, `ios/src/` or `android/src/`
 - Paths shown below assume single project - adjust based on plan.md structure
 
-<!-- 
+<!--
   ============================================================================
   IMPORTANT: The tasks below are SAMPLE TASKS for illustration purposes only.
-  
+
   The /sp.tasks command MUST replace these with actual tasks based on:
   - User stories from spec.md (with their priorities P1, P2, P3...)
   - Feature requirements from plan.md
   - Entities from data-model.md
   - Endpoints from contracts/
-  
+
   Tasks MUST be organized by user story so each story can be:
   - Implemented independently
   - Tested independently
   - Delivered as an MVP increment
-  
+
   DO NOT keep these sample tasks in the generated tasks.md file.
   ============================================================================
 -->
@@ -237,6 +237,15 @@ With multiple developers:
    - Developer B: User Story 2
    - Developer C: User Story 3
 3. Stories complete and integrate independently
+
+---
+
+## Constitution Compliance
+
+- Agentic Development Workflow: Tasks will be implemented by AI agents following the workflow: /sp.constitution → /sp.spec → /sp.plan → /sp.tasks → Implementation
+- Technical Standards: Implementation will use Python 3.13+, UV for environment management, CLI interface
+- Constraints: No manual code writing, no persistence to files/databases, no web/GUI frameworks
+- Spec-driven development is mandatory: All tasks must be based on the specification in spec.md
 
 ---
 
